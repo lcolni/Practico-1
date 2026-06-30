@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoLib - Tu Biblioteca Virtual</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Tus estilos personalizados vinculados a dist -->
+    <link rel="stylesheet" href="dist/css/style.css">
+    <link rel="stylesheet" href="dist/css/mobile.css">
+</head>
+<body>
+
+    <!-- 1. SECCIÓN HERO (Fondo oscuro texturado con Nav y Textos) -->
+    <header class="bg-dark text-white py-5">
+        <div class="container">
+            
+            <!-- Barra de Navegación Superior -->
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-5">
+                <!-- Perfil de Usuario -->
+                <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center" style="width: 42px; height: 42px;">
+                    <span class="text-white">👤</span>
+                </div>
+
+                <!-- Barra de Búsqueda -->
+                <div class="flex-grow-1" style="max-width: 450px;">
+                    <input type="text" class="form-control rounded-pill bg-light border-0 px-3 py-2" placeholder="Buscar...">
+                </div>
+
+                <!-- Carrito y Nombre de la Marca -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="dist/paginas/cart.html" class="btn btn-light rounded-pill btn-sm px-4 py-2 text-dark fw-semibold">Carrito</a>
+                    <span class="fw-bold fs-4">TecnoLib</span>
+                </div>
+            </nav>
+
+            <!-- Textos Principales del Hero -->
+            <div class="row pt-4 pb-2">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <h1 class="display-5 fw-bold mb-3">Tu biblioteca virtual, donde quieras que estés.</h1>
+                    <p class="text-white-50 mb-4">Accede de forma inmediata a miles de libros de programación, revistas científicas y audiolibros.</p>
+                    <a href="#catalogo" class="btn btn-primary rounded px-4 py-2 fw-semibold" style="background-color: #0d6efd; border: none;">Ver Catálogo</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- 2. SECCIÓN DE FILTROS (Categorías superiores) -->
+    <section class="container my-4">
+        <div class="d-flex flex-wrap justify-content-center gap-2 py-3">
+            <button class="btn btn-primary btn-sm rounded-pill px-3 py-1 fw-medium">Libros</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Revistas</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Mangas</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Audiolibros</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">E-Books</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Epub</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Ofertas</button>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 fw-medium text-dark">Historietas</button>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DEL CATÁLOGO (Grilla responsiva de tarjetas) -->
+    <main class="container mb-5" id="catalogo">
+        <div class="row g-4">
+            
+            <!-- Tarjeta 1: El conde de Montecristo -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/ElcondedeMontecristo.jpg" class="card-img-top rounded img-fluid" alt="El conde de Montecristo" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$399</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2: Cien años de soledad -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Cienañosdesoledad.jpg" class="card-img-top rounded img-fluid" alt="Cien años de soledad" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$589</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3: La sombra del viento -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Lasombradelviento.jpg" class="card-img-top rounded img-fluid" alt="La sombra del viento" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$589</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 4: Moby dick -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Mobydick.jpg" class="card-img-top rounded img-fluid" alt="Moby dick" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$399</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 5: Dune -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Dune.jpg" class="card-img-top rounded img-fluid" alt="Dune" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$599</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 6: Alicia en el País de las Maravillas -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/AliciaenelPaísdelasMaravillas.jpg" class="card-img-top rounded img-fluid" alt="Alicia en el País de las Maravillas" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 7: El Gran Gatsby -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/ElGranGatsby.jpg" class="card-img-top rounded img-fluid" alt="El Gran Gatsby" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 8: La Metamorfosis -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/LaMetamorfosis.jpg" class="card-img-top rounded img-fluid" alt="La Metamorfosis" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 9: Crimen y castigo -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Crimenycastigo.jpg" class="card-img-top rounded img-fluid" alt="Crimen y castigo" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 10: Batman -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Batman.jpg" class="card-img-top rounded img-fluid" alt="Batman" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Historieta</span>
+                        <span class="fw-bold text-dark">$589</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 11: 1984 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/1984.jpg" class="card-img-top rounded img-fluid" alt="1984" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 12: Sherlock -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm p-2">
+                    <img src="dist/assets/Portadas/Sherlock.jpg" class="card-img-top rounded img-fluid" alt="Sherlock" style="height: 320px; object-fit: cover;">
+                    <div class="card-body p-2 d-flex justify-content-between align-items-center mt-2">
+                        <span class="badge bg-light text-dark border rounded-pill px-2 py-1 small">Libro</span>
+                        <span class="fw-bold text-dark">$389</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- 4. SECCIÓN FOOTER (Pie de página con fondo oscuro texturado) -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0 text-white-50 small">&copy; 2026 TecnoLib - Biblioteca Virtual.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

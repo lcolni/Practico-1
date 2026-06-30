@@ -1,0 +1,27 @@
+/* ESTILOS PERSONALIZADOS PARA TECNOLIB */
+
+/* Fondo oscuro texturado para Header y Footer */
+.bg-dark {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('../assets/img/FondoAzul.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Estilos para las tarjetas del catálogo */
+.card {
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto hover al pasar por arriba de los libros */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Ajuste de las etiquetas de las tarjetas */
+.badge.bg-light {
+    background-color: #f8f9fa !important;
+    color: #495057 !important;
+}
